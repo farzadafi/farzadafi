@@ -21,21 +21,34 @@
 
 ### ⚡ Technical Arsenal
 
-```zsh
-$ farzadafi --info
-  -> Primary Stack : Java 21+ • Spring Boot • Hibernate • Rust • Python
-  -> Storage & Data: ClickHouse • DuckDB • PostgreSQL • Kafka • Redis • MinIO
-  -> Ops & Workflow: Linux • Docker • Ansible • Nginx • Yazi • Tmux • Vim
-```
-
-<br />
-
-<div align="center">
-
-<!-- Modern Unified Skill Icons -->
-<img src="https://skillicons.dev/icons?i=java,spring,hibernate,rust,py,postgres,mysql,clickhouse,kafka,redis,mongodb,linux,docker,ansible,nginx,bash,git,githubactions,vscode,vim&perline=10" alt="Tech Stack Icons" />
-
-</div>
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="25%"><b>⚙️ Core & Backend</b></td>
+    <td align="center" width="25%"><b>💾 Storage & Streaming</b></td>
+    <td align="center" width="25%"><b>🚢 Cloud & DevOps</b></td>
+    <td align="center" width="25%"><b>🧰 Workflow & CLI</b></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <br />
+      <img src="https://skillicons.dev/icons?i=java,spring,hibernate,rust,py&perline=3" alt="Backend" />
+    </td>
+    <td align="center" valign="top">
+      <br />
+      <img src="https://skillicons.dev/icons?i=postgres,mysql,clickhouse,kafka,redis,mongodb&perline=3" alt="Databases" />
+    </td>
+    <td align="center" valign="top">
+      <br />
+      <img src="https://skillicons.dev/icons?i=linux,docker,ansible,nginx,githubactions&perline=3" alt="DevOps" />
+    </td>
+    <td align="center" valign="top">
+      <br />
+      <img src="https://skillicons.dev/icons?i=vscode,vim,bash,git&perline=2" alt="Tools" />
+      <br /><br />
+      <code>Tmux</code> • <code>Yazi</code> • <code>fzf</code> • <code>DuckDB</code> • <code>MinIO</code>
+    </td>
+  </tr>
+</table>
 
 <br />
 
