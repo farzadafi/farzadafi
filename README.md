@@ -21,34 +21,48 @@
 
 ### ⚡ Technical Arsenal
 
-<table align="center" width="100%">
-  <tr>
-    <td align="center" width="25%"><b>⚙️ Core & Backend</b></td>
-    <td align="center" width="25%"><b>💾 Storage & Streaming</b></td>
-    <td align="center" width="25%"><b>🚢 Cloud & DevOps</b></td>
-    <td align="center" width="25%"><b>🧰 Workflow & CLI</b></td>
-  </tr>
-  <tr>
-    <td align="center" valign="top">
-      <br />
-      <img src="https://skillicons.dev/icons?i=java,spring,hibernate,rust,py&perline=3" alt="Backend" />
-    </td>
-    <td align="center" valign="top">
-      <br />
-      <img src="https://skillicons.dev/icons?i=postgres,mysql,clickhouse,kafka,redis,mongodb&perline=3" alt="Databases" />
-    </td>
-    <td align="center" valign="top">
-      <br />
-      <img src="https://skillicons.dev/icons?i=linux,docker,ansible,nginx,githubactions&perline=3" alt="DevOps" />
-    </td>
-    <td align="center" valign="top">
-      <br />
-      <img src="https://skillicons.dev/icons?i=vscode,vim,bash,git&perline=2" alt="Tools" />
-      <br /><br />
-      <code>Tmux</code> • <code>Yazi</code> • <code>fzf</code> • <code>DuckDB</code> • <code>MinIO</code>
-    </td>
-  </tr>
-</table>
+**⚙️ Core & Backend**
+<p align="left">
+  <img src="https://img.shields.io/badge/Java_21+-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white" alt="Hibernate" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+</p>
+
+**💾 Data Engineering & Storage**
+<p align="left">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/ClickHouse-FFCC00?style=flat-square&logo=clickhouse&logoColor=black" alt="ClickHouse" />
+  <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black" alt="DuckDB" />
+  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/MinIO-C72C48?style=flat-square&logo=minio&logoColor=white" alt="MinIO" />
+  <img src="https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white" alt="Elasticsearch" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/ArangoDB-DDE05B?style=flat-square&logo=arangodb&logoColor=black" alt="ArangoDB" />
+</p>
+
+**🚢 DevOps & Infrastructure**
+<p align="left">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white" alt="Ansible" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</p>
+
+**🧰 Environment & CLI Tools**
+<p align="left">
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Vim-019733?style=flat-square&logo=vim&logoColor=white" alt="Vim" />
+  <img src="https://img.shields.io/badge/Tmux-1BB954?style=flat-square&logo=tmux&logoColor=white" alt="Tmux" />
+  <img src="https://img.shields.io/badge/Yazi-3B82F6?style=flat-square&logo=terminal&logoColor=white" alt="Yazi" />
+  <img src="https://img.shields.io/badge/fzf-10B981?style=flat-square&logo=gnubash&logoColor=white" alt="fzf" />
+</p>
 
 <br />
 
